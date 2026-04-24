@@ -1,0 +1,278 @@
+================================================================================
+[2026-04-17 08:49:34] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 08:25:39
+Finished: 2026-04-17 08:49:34
+Summary: inserted=1, updated=416, skipped=1857, failed=0, processed=2274, total_candidates=2274
+Table events: mode=full_compare: inserted=0, updated=0, skipped=13, failed=0, processed=13, candidate_count=13
+  note: Full compare fallback because no update timestamp column exists.
+Table faculty_tb: mode=full_compare: inserted=0, updated=0, skipped=11, failed=0, processed=11, candidate_count=11
+  note: Full compare fallback because no update timestamp column exists.
+Table fines: mode=full_compare: inserted=0, updated=0, skipped=24, failed=0, processed=24, candidate_count=24
+  note: Full compare fallback because no update timestamp column exists.
+Table fines_archive: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Full compare fallback because no update timestamp column exists.
+Table import_teacher_sched: mode=full_compare: inserted=0, updated=0, skipped=7, failed=0, processed=7, candidate_count=7
+  note: Full compare fallback because no update timestamp column exists.
+Table itso_attendance: mode=incremental: inserted=0, updated=109, skipped=59, failed=0, processed=168, candidate_count=168
+  note: Incremental sync using updated_at.
+Table itso_scans: mode=full_compare: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Full compare fallback because no update timestamp column exists.
+Table lab1_schedule: mode=full_compare: inserted=0, updated=0, skipped=14, failed=0, processed=14, candidate_count=14
+  note: Full compare fallback because no update timestamp column exists.
+Table lab2_schedule: mode=full_compare: inserted=0, updated=0, skipped=11, failed=0, processed=11, candidate_count=11
+  note: Full compare fallback because no update timestamp column exists.
+Table lab3_schedule: mode=full_compare: inserted=0, updated=0, skipped=10, failed=0, processed=10, candidate_count=10
+  note: Full compare fallback because no update timestamp column exists.
+Table lab4_schedule: mode=full_compare: inserted=0, updated=0, skipped=3, failed=0, processed=3, candidate_count=3
+  note: Full compare fallback because no update timestamp column exists.
+Table lab5_schedule: mode=full_compare: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Full compare fallback because no update timestamp column exists.
+Table lab6_schedule: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Full compare fallback because no update timestamp column exists.
+Table lab7_schedule: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Full compare fallback because no update timestamp column exists.
+Table lab8_schedule: mode=full_compare: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Full compare fallback because no update timestamp column exists.
+Table lab9_schedule: mode=full_compare: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Full compare fallback because no update timestamp column exists.
+Table lab_borrowers: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Full compare fallback because no update timestamp column exists.
+Table report_logs: mode=full_compare: inserted=0, updated=0, skipped=1341, failed=0, processed=1341, candidate_count=1341
+  note: Full compare fallback because no update timestamp column exists.
+Table rfid_tb: mode=full_compare: inserted=1, updated=4, skipped=359, failed=0, processed=364, candidate_count=364
+  note: Full compare fallback because no update timestamp column exists.
+Table settings: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Full compare fallback because no update timestamp column exists.
+Table user_photos: mode=full_compare: inserted=0, updated=244, skipped=0, failed=0, processed=244, candidate_count=244
+  note: Full compare fallback because no update timestamp column exists.
+Table users: mode=full_compare: inserted=0, updated=59, skipped=0, failed=0, processed=59, candidate_count=59
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 10:14:21] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 10:11:06
+Finished: 2026-04-17 10:14:21
+Summary: inserted=0, updated=0, skipped=365, failed=0, processed=365, total_candidates=365
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=365, failed=0, processed=365, candidate_count=365
+  note: No non-key columns were selected for this table.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 10:20:34] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 10:17:24
+Finished: 2026-04-17 10:20:34
+Summary: inserted=0, updated=0, skipped=365, failed=0, processed=365, total_candidates=365
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=365, failed=0, processed=365, candidate_count=365
+  note: No non-key columns were selected for this table.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 10:27:30] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 10:24:16
+Finished: 2026-04-17 10:27:30
+Summary: inserted=1, updated=0, skipped=364, failed=0, processed=365, total_candidates=365
+Table rfid_tb: mode=full_compare: inserted=1, updated=0, skipped=364, failed=0, processed=365, candidate_count=365
+  note: Selected columns: id, rfid, snames, course, section, Sex, created_at, synced, phone.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 11:09:12] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 11:06:02
+Finished: 2026-04-17 11:09:12
+Summary: inserted=0, updated=1, skipped=364, failed=0, processed=365, total_candidates=365
+Table rfid_tb: mode=full_compare: inserted=0, updated=1, skipped=364, failed=0, processed=365, candidate_count=365
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 11:17:39] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 11:14:23
+Finished: 2026-04-17 11:17:39
+Summary: inserted=0, updated=1, skipped=364, failed=0, processed=365, total_candidates=365
+Table rfid_tb: mode=full_compare: inserted=0, updated=1, skipped=364, failed=0, processed=365, candidate_count=365
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:19:30] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:16:07
+Finished: 2026-04-17 12:19:30
+Summary: inserted=0, updated=0, skipped=363, failed=0, processed=363, total_candidates=363
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=0, processed=363, candidate_count=363
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:26:45] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:23:25
+Finished: 2026-04-17 12:26:45
+Summary: inserted=0, updated=0, skipped=363, failed=0, processed=363, total_candidates=363
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=0, processed=363, candidate_count=363
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:30:48] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:30:46
+Finished: 2026-04-17 12:30:48
+Summary: inserted=0, updated=0, skipped=363, failed=0, processed=363, total_candidates=363
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=0, processed=363, candidate_count=363
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:31:44] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:31:42
+Finished: 2026-04-17 12:31:44
+Summary: inserted=1, updated=0, skipped=363, failed=0, processed=364, total_candidates=364
+Table rfid_tb: mode=full_compare: inserted=1, updated=0, skipped=363, failed=0, processed=364, candidate_count=364
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:32:32] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:32:19
+Finished: 2026-04-17 12:32:32
+Summary: inserted=0, updated=0, skipped=705, failed=0, processed=705, total_candidates=705
+Table events: mode=full_compare: inserted=0, updated=0, skipped=13, failed=0, processed=13, candidate_count=13
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines: mode=full_compare: inserted=0, updated=0, skipped=24, failed=0, processed=24, candidate_count=24
+  note: Matching by fine_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines_archive: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by archive_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table itso_attendance: mode=incremental: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Matching by rfid, attendance_date.
+  note: Incremental sync using updated_at.
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=0, processed=363, candidate_count=363
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table settings: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table user_photos: mode=full_compare: inserted=0, updated=0, skipped=244, failed=0, processed=244, candidate_count=244
+  note: Matching by photo_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table users: mode=full_compare: inserted=0, updated=0, skipped=59, failed=0, processed=59, candidate_count=59
+  note: Matching by user_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:32:57] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:32:55
+Finished: 2026-04-17 12:32:57
+Summary: inserted=0, updated=0, skipped=363, failed=0, processed=363, total_candidates=363
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=0, processed=363, candidate_count=363
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-17 12:34:36] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-17 12:34:33
+Finished: 2026-04-17 12:34:36
+Summary: inserted=0, updated=0, skipped=363, failed=1, processed=364, total_candidates=364
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=363, failed=1, processed=364, candidate_count=364
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+  error: Duplicate entry '1111111111' for key 'rfid'
+
+================================================================================
+[2026-04-17 12:38:47] ONLINE_TO_LOCAL triggered by cubhiiexd
+Started: 2026-04-17 12:38:32
+Finished: 2026-04-17 12:38:47
+Summary: inserted=9, updated=0, skipped=874, failed=0, processed=883, total_candidates=883
+Table events: mode=full_compare: inserted=1, updated=0, skipped=13, failed=0, processed=14, candidate_count=14
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines: mode=full_compare: inserted=0, updated=0, skipped=24, failed=0, processed=24, candidate_count=24
+  note: Matching by fine_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines_archive: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by archive_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table itso_attendance: mode=incremental: inserted=6, updated=0, skipped=169, failed=0, processed=175, candidate_count=175
+  note: Matching by rfid, attendance_date.
+  note: Incremental sync using updated_at.
+Table rfid_tb: mode=full_compare: inserted=2, updated=0, skipped=363, failed=0, processed=365, candidate_count=365
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table settings: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table user_photos: mode=full_compare: inserted=0, updated=0, skipped=244, failed=0, processed=244, candidate_count=244
+  note: Matching by photo_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table users: mode=full_compare: inserted=0, updated=0, skipped=59, failed=0, processed=59, candidate_count=59
+  note: Matching by user_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-20 14:41:12] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-20 14:40:25
+Finished: 2026-04-20 14:41:12
+Summary: inserted=0, updated=49, skipped=661, failed=0, processed=710, total_candidates=710
+Table db_sync_state: mode=incremental: inserted=0, updated=1, skipped=1, failed=0, processed=2, candidate_count=2
+  note: Matching by direction, table_name.
+  note: Incremental sync using updated_at.
+Table events: mode=full_compare: inserted=0, updated=0, skipped=14, failed=0, processed=14, candidate_count=14
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines: mode=full_compare: inserted=0, updated=0, skipped=24, failed=0, processed=24, candidate_count=24
+  note: Matching by fine_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines_archive: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by archive_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table itso_attendance: mode=incremental: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Matching by rfid, attendance_date.
+  note: Incremental sync using updated_at.
+Table rfid_tb: mode=full_compare: inserted=0, updated=48, skipped=317, failed=0, processed=365, candidate_count=365
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+  error: Failed to add column rfid_tb.status: Invalid default value for 'status'
+Table settings: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table user_photos: mode=full_compare: inserted=0, updated=0, skipped=244, failed=0, processed=244, candidate_count=244
+  note: Matching by photo_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table users: mode=full_compare: inserted=0, updated=0, skipped=59, failed=0, processed=59, candidate_count=59
+  note: Matching by user_id.
+  note: Full compare fallback because no update timestamp column exists.
+
+================================================================================
+[2026-04-20 14:44:53] LOCAL_TO_ONLINE triggered by cubhiiexd
+Started: 2026-04-20 14:44:33
+Finished: 2026-04-20 14:44:53
+Summary: inserted=0, updated=1, skipped=708, failed=0, processed=709, total_candidates=709
+Table db_sync_state: mode=incremental: inserted=0, updated=1, skipped=0, failed=0, processed=1, candidate_count=1
+  note: Matching by direction, table_name.
+  note: Incremental sync using updated_at.
+Table events: mode=full_compare: inserted=0, updated=0, skipped=14, failed=0, processed=14, candidate_count=14
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines: mode=full_compare: inserted=0, updated=0, skipped=24, failed=0, processed=24, candidate_count=24
+  note: Matching by fine_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table fines_archive: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by archive_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table itso_attendance: mode=incremental: inserted=0, updated=0, skipped=0, failed=0, processed=0, candidate_count=0
+  note: Matching by rfid, attendance_date.
+  note: Incremental sync using updated_at.
+Table rfid_tb: mode=full_compare: inserted=0, updated=0, skipped=365, failed=0, processed=365, candidate_count=365
+  note: Added missing columns on target: status.
+  note: Matching by rf_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table settings: mode=full_compare: inserted=0, updated=0, skipped=1, failed=0, processed=1, candidate_count=1
+  note: Matching by id.
+  note: Full compare fallback because no update timestamp column exists.
+Table user_photos: mode=full_compare: inserted=0, updated=0, skipped=244, failed=0, processed=244, candidate_count=244
+  note: Matching by photo_id.
+  note: Full compare fallback because no update timestamp column exists.
+Table users: mode=full_compare: inserted=0, updated=0, skipped=59, failed=0, processed=59, candidate_count=59
+  note: Matching by user_id.
+  note: Full compare fallback because no update timestamp column exists.
+

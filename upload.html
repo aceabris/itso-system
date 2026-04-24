@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Upload Student Photo</title>
+</head>
+<body>
+
+<h2>Upload Student Photo</h2>
+
+<input type="text" id="photo_id" placeholder="Student ID (e.g. 14-0708)" required>
+<br><br>
+
+<input type="file" id="photo" accept="image/*" required>
+<br><br>
+
+<button id="uploadBtn">Upload</button>
+
+<p id="status"></p>
+
+<script>
+const cloudName = "dlpxh0d55";
+const uploadPreset = "itso_photos";
+
+const statusEl = document.getElementById("status");
+
+document.getElementById("uploadBtn").addEventListener("click", async () => {
+
+  const userId = document.getElementById("photo_id").value.trim();
+  const fileInput = document.getElementById("photo");
+
+  if (!userId) {
+    alert("Enter Student ID.");
+    return;
+  }
+
+  if (!fileInput.files.length) {
+    alert("Choose a photo.");
+    return;
+  }
+
+  const file = fileInput.files[0];
+
+  if (file.size > 5 * 1024 * 1024) {
+    alert("Max 5MB only.");
+    return;
+  }
+
+  try {
+
+    // =============================
+    // STEP 1: Upload to Cloudinary
+    // =============================
+    statusEl.textContent = "Uploading to Cloudinary...";
+
+    const formData = new FormData();
+    formData.append("file", file);
+    formData.append("upload_preset", uploadPreset);
+
+    const uploadUrl = `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`;
+
+    const uploadRes = await fetch(uploadUrl, {
+      method: "POST",
+      body: formData
+    });
+
+    const uploadData = await uploadRes.json();
+    console.log("Cloudinary response:", uploadData);
+
+    if (!uploadRes.ok || !uploadData.secure_url) {
+      statusEl.textContent = "Upload failed: " + 
+        (uploadData?.error?.message || uploadRes.status);
+      return;
+    }
+
+    // =============================
+    // STEP 2: Save to Database
+    // =============================
+    statusEl.textContent = "Saving URL to database...";
+
+    const saveRes = await fetch("save_photo_url.php", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        id: userId,
+        photo_url: uploadData.secure_url,
+        public_id: uploadData.public_id
+      })
+    });
+
+    const saveText = await saveRes.text();
+    console.log("Save response:", saveText);
+
+    if (saveText.trim() !== "OK") {
+      statusEl.textContent = "DB save failed: " + saveText;
+      return;
+    }
+
+    // =============================
+    // SUCCESS
+    // =============================
+    statusEl.innerHTML = `
+      <strong>Saved Successfully!</strong><br>
+      <a href="view_photo.php?id=${encodeURIComponent(userId)}" target="_blank">
+        View Photo
+      </a>
+    `;
+
+  } catch (error) {
+    console.error(error);
+    statusEl.textContent = "Unexpected error occurred.";
+  }
+
+});
+</script>
+
+</body>
+</html>
